@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Binaries
+*.exe
+*.msi
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
